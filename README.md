@@ -1,5 +1,11 @@
 # Eclipse Apoapsis GitHub Actions
 
+> [!WARNING]
+> This repository is a fork of [`eclipse-apoapsis/actions`](https://github.com/eclipse-apoapsis/actions) for Bosch internal usage only.
+> It is **not** an officially maintained fork of the ORT Server GitHub Actions.
+> The actions in this fork may contain Bosch-specific changes and may not even work with the upstream [ORT Server](https://github.com/eclipse-apoapsis/ort-server).
+> For the official actions, use the [upstream repository](https://github.com/eclipse-apoapsis/actions).
+
 [![Release](https://img.shields.io/github/v/release/eclipse-apoapsis/actions.svg)](https://github.com/eclipse-apoapsis/actions/releases/latest)
 
 ## Versioning
