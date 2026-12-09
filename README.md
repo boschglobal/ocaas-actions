@@ -17,22 +17,23 @@ steps:
 - name: Setup OSC
   uses: eclipse-apoapsis/actions/setup-osc@v1
   with:
-    url: https://ort-server.example.com
     token: ${{ secrets.ORT_SERVER_TOKEN }}
 ```
 
 ### Download
 
-`osc-version`: The version of OSC to set up. Supported values:
-  - "server" (default): Automatically downloads the OSC version matching the configured ORT Server instance.
-  - "latest": Downloads the latest released version of OSC.
-  - A specific version, e.g. "0.54.0".
+The action downloads OSC from the configured ORT Server instance (`url`, by default the OCaaS ORT Server), which
+provides the OSC version that matches the server version. The action fails if the ORT Server does not provide OSC for
+the operating system and architecture of the runner.
+
+`osc-version`: The action ignores this input and logs a notice if it is set to a version. The input remains available
+for backward compatibility.
 
 #### Configuration
 
 The action can be configured to use authentication with the ORT Server instance using the following options:
 
-- `url`: The base URL of the ORT Server instance.
+- `url`: The base URL of the ORT Server instance (optional). Defaults to `https://api.ocaas.bosch.tech`.
 - `username`: The username to use for authentication.
 - `password`: The password to use for authentication.
 - `token`: The token to use for authentication, as an alternative to `username` and `password`.
